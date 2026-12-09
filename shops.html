@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>お店を探す｜グルトニー（北九州の店舗データベース214店）</title>
+<meta name="description" content="グルトニーの店舗データベース。全214店を店名・メニュー・エリア（区・町名）・ジャンルで検索できます。運営が実際に食べた実食店90店には「実食」バッジ付き。ラーメン・定食・カフェ・居酒屋・スイーツ・バー・カラオケまで横断検索。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="グルトニー">
+<meta property="og:title" content="お店を探す｜グルトニー">
+<meta property="og:description" content="北九州を中心に全214店を掲載。実食90店＋未訪問店データベースを、エリア・ジャンル・キーワードで検索できます。">
+<meta property="og:image" content="assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a class="logo" href="index.html"><span class="logo-mark">グ</span><span>グルトニー<small>GURUTONY</small></span></a>
+    <nav class="main-nav">
+      <a href="index.html">トップ</a>
+      <a href="shops.html" class="active">お店を探す</a>
+      <a href="about.html">運営について</a>
+    </nav>
+  </div>
+</header>
+
+<div class="page-hero">
+  <h1>お店を探す</h1>
+  <p>掲載店舗データベース（全214店）｜「実食」バッジは運営が実際に食べたお店です</p>
+</div>
+
+<main class="wrap">
+  <div class="filters">
+    <input type="search" id="f-query" placeholder="店名・メニュー・町名で検索" aria-label="キーワード検索">
+    <select id="f-ward" aria-label="エリアで絞り込み"><option value="">すべてのエリア</option></select>
+    <select id="f-category" aria-label="ジャンルで絞り込み"><option value="">すべてのジャンル</option></select>
+    <div class="checkline">
+      <label><input type="checkbox" id="f-visited"> 実食店のみ</label>
+      <label>並び順：
+        <select id="f-sort" style="width:auto;padding:6px 10px">
+          <option value="pickup">おすすめ順</option>
+          <option value="rating">Google評価が高い順</option>
+          <option value="newvisit">訪問日が新しい順</option>
+          <option value="name">店名順</option>
+        </select>
+      </label>
+    </div>
+  </div>
+
+  <p class="result-count" id="result-count"></p>
+  <div class="card-grid" id="shop-grid"></div>
+  <div class="no-result" id="no-result" style="display:none">
+    条件に合うお店が見つかりませんでした。検索条件を変えてお試しください。<br>
+    料理教室・キッチンカーの店舗データは現在収集中です。
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-brand">グルトニー</div>
+    <div class="footer-links">
+      <a href="index.html">トップ</a>
+      <a href="shops.html">お店を探す</a>
+      <a href="about.html">運営について</a>
+      <a href="https://www.instagram.com/masayasu1988828/" target="_blank" rel="noopener">昼メシ余談 Instagram</a>
+      <a href="https://www.instagram.com/odekake_yodan/" target="_blank" rel="noopener">おでかけ余談 Instagram</a>
+      <a href="https://lit.link/masayasuh" target="_blank" rel="noopener">lit.link</a>
+    </div>
+    <p class="footer-note">
+      グルトニー｜北九州の食とつながりのポータル　運営：YODAN<br>
+      掲載情報は確認時点のものです。営業時間・定休日・価格は変更される場合がありますので、お出かけ前に各店舗へご確認ください。<br>
+      Google評価は取得済みの店舗のみ表示しています。未訪問のお店に味の感想は掲載していません。
+    </p>
+  </div>
+</footer>
+
+<div class="modal-backdrop" id="modal-backdrop" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true">
+    <button class="modal-close" id="modal-close" aria-label="閉じる">✕</button>
+    <div id="modal-content"></div>
+  </div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>

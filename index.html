@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>グルトニー｜北九州の食とつながりのポータル</title>
+<meta name="description" content="グルトニーは北九州の「食と憩い」が集まるポータルサイト。運営YODAN（昼メシ余談）が実際に食べた実食店90店と、街のお店データベース214店を掲載。ラーメン・定食・カフェ・居酒屋・スイーツ・バー・カラオケまで、区やジャンルから探せます。掲載・修正はいつでも無料、評価は売りません。">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="グルトニー">
+<meta property="og:title" content="グルトニー｜北九州の食とつながりのポータル">
+<meta property="og:description" content="北九州の「食と憩い」のすべてが集まる、みんなで育てる街の食の広場。実食90店＋店舗データベース214店を掲載中。運営：YODAN">
+<meta property="og:image" content="assets/og-image.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="グルトニー｜北九州の食とつながりのポータル">
+<meta name="twitter:description" content="北九州の「食と憩い」が集まるポータル。実食90店＋店舗DB214店掲載中。運営：YODAN">
+<meta name="twitter:image" content="assets/og-image.jpg">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+
+<header class="site-header">
+<div class="header-inner">
+<a class="logo" href="index.html"><span class="logo-mark">グ</span><span>グルトニー<small>GURUTONY</small></span></a>
+<nav class="main-nav">
+<a href="index.html" class="active">トップ</a>
+<a href="shops.html">お店を探す</a>
+<a href="about.html">運営について</a>
+</nav>
+</div>
+</header>
+
+<div class="hero">
+<div class="hero-kicker">KITAKYUSHU FOOD &amp; COMMUNITY PORTAL</div>
+<h1>グルトニー</h1>
+<div class="hero-sub">北九州の食とつながりのポータル</div>
+<p>北九州の「食と憩い」のすべてが集まる、みんなで育てる街の食の広場。運営が実際に食べた「実食店」の記録と、街のお店データベースがひとつにつながっています。点数で格付けする場所ではなく、「推し」のお店を持ち寄って街の食を応援する場所です。</p>
+<div class="hero-by">運営：YODAN（昼メシ余談）</div>
+<form class="hero-search" action="shops.html" method="get">
+<input type="search" name="q" placeholder="店名・メニュー・エリアで検索（例：ラーメン、黒崎）" aria-label="お店を検索">
+<button type="submit">探す</button>
+</form>
+<div class="hero-stats">
+<div class="stat-chip"><div class="num" id="stat-total">-</div><div class="lbl">掲載店舗</div></div>
+<div class="stat-chip"><div class="num" id="stat-visited">-</div><div class="lbl">実食店（訪問済み）</div></div>
+<div class="stat-chip"><div class="num" id="stat-areas">-</div><div class="lbl">エリア（区・市町）</div></div>
+</div>
+</div>
+
+<main class="wrap">
+
+<section class="block">
+<h2 class="section-title">グルトニーって？</h2>
+<p class="section-lead">ほかのグルメサイトにない、3つの仕組みでできています。</p>
+<div class="feature-grid">
+<div class="feature-box">
+<span class="emoji">🍚</span>
+<h3>実食の記録が核</h3>
+<p>運営「昼メシ余談」が実際に食べてきたお店には「実食」バッジが付きます。食べたメニュー・実価格・訪問日つきで、行った店とこれから行く店が同じ地図の上でつながります。</p>
+</div>
+<div class="feature-box">
+<span class="emoji">🗂️</span>
+<h3>全カテゴリ横断の店舗DB</h3>
+<p>飲食店だけでなく、カフェ・バー・居酒屋・テイクアウト・スイーツ・カラオケまで。料理教室とキッチンカーは現在データ収集中です。区・町名の細かさで探せます。</p>
+</div>
+<div class="feature-box">
+<span class="emoji">🤝</span>
+<h3>お店と客がつながる場所へ</h3>
+<p>お店の掲載・修正・削除はいつでも無料。評価や順位、バッジをお金で売ることはありません。みんなで街の食を育てる広場を目指しています。</p>
+</div>
+</div>
+</section>
+
+<section class="block">
+<h2 class="section-title">実食ピックアップ</h2>
+<p class="section-lead">運営が実際に食べたお店から、新しい訪問順にご紹介します。カードを押すと詳細が見られます。</p>
+<div class="card-grid" id="pickup-grid"></div>
+<p style="margin-top:16px"><a href="shops.html?visited=1">実食店だけを見る →</a>　<a href="shops.html">全214店を見る →</a></p>
+</section>
+
+<section class="block">
+<h2 class="section-title">エリアから探す</h2>
+<p class="section-lead">北九州市の7区を中心に、近郊のまちのお店も掲載しています。</p>
+<div class="chip-row" id="area-chips"></div>
+</section>
+
+<section class="block">
+<h2 class="section-title">ジャンルから探す</h2>
+<p class="section-lead">今日の気分で選んでください。</p>
+<div class="chip-row" id="category-chips"></div>
+</section>
+
+<section class="block">
+<h2 class="section-title">コミュニティについて</h2>
+<div class="notice-box">
+<strong>掲示板・口コミ投稿などのコミュニティ機能は、現在準備中です。</strong><br>
+グルトニーでは、お店への口コミや街のみなさんの交流の場を準備しています。公開の準備が整い次第、このサイトでお知らせします。それまでは、実食の様子を「昼メシ余談」「おでかけ余談」のSNSで発信していますので、そちらもぜひご覧ください。
+</div>
+</section>
+
+<section class="block">
+<h2 class="section-title">つながる・フォローする</h2>
+<p class="section-lead">グルトニーの運営アカウントと関連リンクです。</p>
+<div class="link-grid">
+<a class="link-card" href="https://www.instagram.com/masayasu1988828/" target="_blank" rel="noopener">
+<h3>🍚 昼メシ余談（Instagram）</h3>
+<p>北九州のランチ・ラーメン・定食・個人店を発信する、グルトニーの運営アカウント。実食店はここから生まれています。</p>
+</a>
+<a class="link-card" href="https://www.instagram.com/odekake_yodan/" target="_blank" rel="noopener">
+<h3>🎪 おでかけ余談（Instagram）</h3>
+<p>北九州のイベント・おでかけ情報専門アカウント。毎朝その日のイベント、毎週月曜に週まとめを投稿しています。</p>
+</a>
+<a class="link-card" href="https://www.youtube.com/channel/UCUbc_rPMpsKy_zvlpOL15gQ" target="_blank" rel="noopener">
+<h3>▶️ 昼メシ余談（YouTube）</h3>
+<p>お店紹介の動画版。Shortsで実食の様子をお届けしています。</p>
+</a>
+<a class="link-card" href="https://muse.ai/s/zhou-mesiyu-tan-xing-tutaodian-matupu-txs6xyxbxe2ux0f1/15FBaM6TFqDuk0C8w1BFNUUajBW3kk0Gq5bZfIImBmk" target="_blank" rel="noopener">
+<h3>🗺️ 行ったお店マップ</h3>
+<p>昼メシ余談が訪問したお店を地図で一覧できる、行ったお店マップはこちら。</p>
+</a>
+<a class="link-card" href="https://lit.link/masayasuh" target="_blank" rel="noopener">
+<h3>🔗 リンク集（lit.link）</h3>
+<p>運営の全事業・全アカウントへのリンクをまとめたページです。</p>
+</a>
+<a class="link-card" href="about.html">
+<h3>🏠 運営について・お問い合わせ</h3>
+<p>運営方針と、お店の掲載・修正のご相談（無料）についてはこちら。</p>
+</a>
+</div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+<div class="footer-inner">
+<div class="footer-brand">グルトニー</div>
+<div class="footer-links">
+<a href="index.html">トップ</a>
+<a href="shops.html">お店を探す</a>
+<a href="about.html">運営について</a>
+<a href="https://www.instagram.com/masayasu1988828/" target="_blank" rel="noopener">昼メシ余談 Instagram</a>
+<a href="https://www.instagram.com/odekake_yodan/" target="_blank" rel="noopener">おでかけ余談 Instagram</a>
+<a href="https://lit.link/masayasuh" target="_blank" rel="noopener">lit.link</a>
+</div>
+<p class="footer-note">
+グルトニー｜北九州の食とつながりのポータル　運営：YODAN<br>
+掲載情報は確認時点のものです。営業時間・定休日・価格は変更される場合がありますので、お出かけ前に各店舗へご確認ください。<br>
+「実食」バッジは運営が実際に訪問・飲食したお店にのみ付いています。未訪問のお店に味の感想は掲載していません。
+</p>
+</div>
+</footer>
+
+<div class="modal-backdrop" id="modal-backdrop" aria-hidden="true">
+<div class="modal" role="dialog" aria-modal="true">
+<button class="modal-close" id="modal-close" aria-label="閉じる">✕</button>
+<div id="modal-content"></div>
+</div>
+</div>
+
+<script src="assets/app.js"></script>
+</body>
+</html>
